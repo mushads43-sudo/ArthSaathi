@@ -269,28 +269,28 @@ pnpm --filter @workspace/db run push
 
 ## Key Features Walkthrough
 
-### 🎤 VAANI — Voice Assistant (`/voice`)
+### VAANI — Voice Assistant (`/voice`)
 Speak in Hindi, Tamil, Marathi or 9 other languages. Real-time multi-agent response showing fraud risk, affordability analysis, and government scheme alternatives.
 
-### 🛡️ RAKSHAK — Fraud Center (`/fraud`)
+### RAKSHAK — Fraud Center (`/fraud`)
 Paste any SMS, WhatsApp message, or URL. Get an instant risk score with red flag breakdown and recommended actions.
 
-### 🧭 DISHA — Scheme Discovery (`/schemes`)
+### DISHA — Scheme Discovery (`/schemes`)
 Browse 500+ government schemes with automatic eligibility matching based on your profile. Click any scheme for full eligibility criteria, required documents, and direct apply link.
 
-### 🐷 NIDHI — Savings Planner (`/savings`)
+### NIDHI — Savings Planner (`/savings`)
 Visual budget breakdown, savings trend chart, emergency fund tracker, and NIDHI AI recommendations to improve your savings rate.
 
-### 📚 SAATHI Academy (`/academy`)
+### SAATHI Academy (`/academy`)
 8 financial literacy courses with XP gamification. 2-minute micro-lessons with audio-first design for low-literacy users.
 
-### 📈 SETU — Investment Guide (`/investment`)
+### SETU — Investment Guide (`/investment`)
 Risk profile selector (Conservative / Moderate / Aggressive), portfolio allocation donut chart, and an interactive SIP calculator projecting wealth over 5, 10, and 20 years.
 
-### 🌾 KRISHI Farmer Center (`/farmer`)
+### KRISHI Farmer Center (`/farmer`)
 Seasonal crop calendar, active crop tracking, live APMC market prices, agricultural loan comparison, and government subsidy status.
 
-### 🎭 Pitch Deck (`/pitch`)
+### Pitch Deck (`/pitch`)
 9 animated slides covering Problem → Solution → Agents → How It Works → Impact → Technology → Market → CTA. Navigate with arrow keys or click the dots.
 
 ---
@@ -347,5 +347,4 @@ ArthSaathi is an educational hackathon prototype. It is **not** a SEBI-registere
 
 <div align="center">
   <strong>ArthSaathi · अर्थसाथी</strong><br/>
-  Built with ❤️ for India's financial inclusion
 </div>
