@@ -1,0 +1,651 @@
+Use this as a **single prompt in Replit AI ("Build an app from prompt")**. It is written like a startup product specification so Replit generates a polished prototype instead of a generic chatbot.
+
+---
+
+# REPLIT AI PROMPT
+
+Build a production-grade fintech web application called **ArthSaathi (अर्थसाथी)**.
+
+## Product Vision
+
+ArthSaathi is India's first **Adaptive Financial Empowerment Operating System**.
+
+Unlike traditional financial chatbots, ArthSaathi is a **multilingual, voice-first, multi-agent AI platform** that helps users understand, protect, and improve their financial lives.
+
+Target users include:
+
+* School teachers
+* Gig workers
+* Farmers
+* Rural citizens
+* First-time financial users
+* Senior citizens
+* Visually impaired users
+* Government scheme beneficiaries
+
+The platform must feel like a premium fintech product comparable to CRED, Zerodha, Groww, and Perplexity AI combined.
+
+Theme should be modern, futuristic, trustworthy, and financial.
+
+---
+
+# DESIGN SYSTEM
+
+## Colors
+
+Background:
+Deep Navy #060B3D
+
+Primary Gradient:
+Neon Blue → Cyan → Purple
+
+Accent:
+#7C4DFF
+#00D4FF
+
+Success:
+#00E676
+
+Warning:
+#FFC107
+
+Danger:
+#FF5252
+
+Cards:
+Glassmorphism style
+
+---
+
+## Typography
+
+Use Inter or Poppins.
+
+Professional fintech appearance.
+
+Large headings.
+Clean spacing.
+Rounded cards.
+Soft shadows.
+
+---
+
+# APPLICATION STRUCTURE
+
+Create the following pages:
+
+## 1. Landing Page
+
+Hero section:
+
+Logo:
+ArthSaathi (अर्थसाथी)
+
+Tagline:
+
+"समझो | सुरक्षित रहो | समृद्ध बनो"
+
+Subheading:
+
+India's Adaptive Financial Empowerment Operating System
+
+Show animated central logo containing:
+
+* ₹ symbol
+* Shield
+* Helping hand
+* AI nodes
+
+Around it display all AI agents:
+
+RAKSHAK
+NIDHI
+DISHA
+KRISHI
+SAATHI
+VAANI
+SETU
+
+Buttons:
+
+Start Journey
+Watch Demo
+
+Sections:
+
+Problem
+Features
+AI Agents
+How It Works
+Impact Metrics
+Testimonials
+Footer
+
+---
+
+# 2. User Onboarding
+
+Beautiful conversational onboarding.
+
+Step 1:
+Language Selection
+
+Support:
+
+Hindi
+English
+Marathi
+Gujarati
+Tamil
+Telugu
+Kannada
+Malayalam
+Punjabi
+Bengali
+Odia
+Urdu
+
+Step 2:
+Voice Permission
+
+Enable microphone
+
+Step 3:
+Occupation
+
+Teacher
+Farmer
+Gig Worker
+Student
+Business Owner
+Homemaker
+Other
+
+Step 4:
+Income Type
+
+Fixed
+Variable
+Seasonal
+
+Step 5:
+Financial Goal
+
+Emergency Fund
+Buy House
+Education
+Retirement
+Debt Reduction
+Investments
+
+Step 6:
+Accessibility Preferences
+
+Voice Navigation
+Large Text
+High Contrast
+Screen Reader
+
+After onboarding generate user profile.
+
+---
+
+# 3. Personalized Dashboard
+
+This should be the most beautiful page.
+
+Top:
+
+"Namaste Muskaan 👋"
+
+Show profile summary.
+
+Display 4 premium score cards:
+
+Financial Health Score
+78%
+
+Savings Score
+82%
+
+Fraud Safety Score
+95%
+
+Financial Literacy Score
+68%
+
+Use circular progress indicators.
+
+---
+
+# 4. AI Agent Hub
+
+Display all 7 agents as premium cards.
+
+Each card must contain:
+
+Icon
+Description
+Status
+Last Activity
+
+Agents:
+
+## VAANI
+
+Voice assistant
+
+Responsibilities:
+
+Speech
+Translation
+Communication
+
+---
+
+## RAKSHAK
+
+Fraud protection agent
+
+Responsibilities:
+
+Fraud detection
+Scam prevention
+UPI risk analysis
+Link scanning
+
+---
+
+## NIDHI
+
+Savings and budgeting agent
+
+Responsibilities:
+
+Budgeting
+Savings plans
+Emergency fund planning
+
+---
+
+## KRISHI
+
+Farmer support agent
+
+Responsibilities:
+
+Agriculture finance
+Crop planning
+Farmer subsidies
+
+---
+
+## DISHA
+
+Government schemes agent
+
+Responsibilities:
+
+Eligibility matching
+Subsidy discovery
+Scheme reminders
+
+---
+
+## SAATHI
+
+Financial literacy coach
+
+Responsibilities:
+
+Micro-learning
+Financial education
+Behaviour coaching
+
+---
+
+## SETU
+
+Investment advisor and human escalation
+
+Responsibilities:
+
+Investment guidance
+Risk profiling
+Expert connection
+
+---
+
+# 5. Voice Assistant Interface
+
+Large glowing microphone.
+
+Waveform animation.
+
+User can speak naturally.
+
+Example:
+
+"Mujhe 50,000 ka loan offer aaya hai"
+
+Show AI response.
+
+Include:
+
+Transcription
+Translation
+Response
+
+---
+
+# 6. Chat Experience
+
+Modern AI chat interface similar to ChatGPT.
+
+Support:
+
+Voice
+Text
+WhatsApp style layout
+
+When user sends query:
+
+Show multi-agent reasoning.
+
+Example:
+
+User:
+
+"I received WhatsApp message offering instant ₹50,000 loan."
+
+Response panel:
+
+RAKSHAK Analysis:
+Scam Risk = 92%
+
+NIDHI Analysis:
+Loan affordability low
+
+DISHA Analysis:
+Government alternatives available
+
+VAANI:
+Explains recommendation in user's language
+
+Final Recommendation:
+Fraud Alert
+Safer Alternatives
+Next Actions
+
+Display visually.
+
+---
+
+# 7. Fraud Protection Center (RAKSHAK)
+
+Dedicated page.
+
+Features:
+
+Paste SMS
+Paste WhatsApp Message
+Paste URL
+
+Generate:
+
+Fraud Risk Score
+Threat Level
+Red Flags
+Recommended Actions
+
+Beautiful risk gauge.
+
+---
+
+# 8. Government Schemes Center (DISHA)
+
+Search schemes.
+
+Show cards:
+
+Scheme Name
+Eligibility
+Benefits
+Last Date
+Required Documents
+
+Examples:
+
+PM Kisan
+PMJDY
+PM SVANidhi
+Ayushman Bharat
+
+Add eligibility checker.
+
+---
+
+# 9. Savings Planner (NIDHI)
+
+Dashboard:
+
+Income
+Expenses
+Savings
+
+Show:
+
+Budget breakdown
+
+Emergency Fund Tracker
+
+Monthly goals
+
+Savings recommendations
+
+Charts and graphs.
+
+---
+
+# 10. Financial Literacy Academy (SAATHI)
+
+Netflix-style learning section.
+
+Cards:
+
+Insurance Basics
+Avoiding Fraud
+UPI Safety
+Investments 101
+Government Benefits
+
+Each lesson:
+
+2 minutes
+
+Progress tracking.
+
+---
+
+# 11. Investment Guidance (SETU)
+
+Show:
+
+Risk Profile
+
+Conservative
+Moderate
+Aggressive
+
+Recommendations:
+
+FD
+Mutual Funds
+Index Funds
+Government Bonds
+
+Include disclaimer:
+
+Educational guidance only.
+
+Not investment advice.
+
+---
+
+# 12. Farmer Finance Center (KRISHI)
+
+Show:
+
+Crop Calendar
+
+Weather Widget
+
+Government Subsidies
+
+Agricultural Loans
+
+Seasonal Planning
+
+---
+
+# 13. Impact Dashboard
+
+Premium analytics page.
+
+Metrics:
+
+Users Supported
+50,000+
+
+Frauds Prevented
+12,000+
+
+Schemes Discovered
+25,000+
+
+Benefits Claimed
+₹5 Cr+
+
+Savings Generated
+₹10 Cr+
+
+Charts:
+
+Savings Growth
+Fraud Prevention
+Scheme Adoption
+Literacy Improvement
+
+---
+
+# MULTI-AGENT ARCHITECTURE VISUALIZATION
+
+Create an interactive architecture page.
+
+Flow:
+
+User Query
+↓
+Context Engine
+↓
+LangGraph Orchestrator
+↓
+Agent Selection
+↓
+RAKSHAK
+NIDHI
+DISHA
+KRISHI
+SAATHI
+VAANI
+SETU
+↓
+Knowledge Layer
+↓
+Recommendation Engine
+↓
+Final Response
+
+Animate the flow.
+
+---
+
+# DATA MODEL
+
+Create realistic mock database models.
+
+User
+UserProfile
+AgentInteractions
+Recommendations
+FraudReports
+SavingsGoals
+GovernmentSchemes
+Escalations
+
+Show sample data.
+
+---
+
+# ACCESSIBILITY
+
+Must support:
+
+Screen readers
+
+Keyboard navigation
+
+Large text mode
+
+Voice navigation
+
+High contrast mode
+
+WCAG compliant design
+
+---
+
+# TECHNICAL REQUIREMENTS
+
+Frontend:
+
+Next.js
+React
+TypeScript
+TailwindCSS
+Framer Motion
+
+Backend:
+
+FastAPI
+
+Mock APIs
+
+Database:
+
+PostgreSQL schema
+
+Authentication:
+
+Email
+Google Login
+
+Charts:
+
+Recharts
+
+Icons:
+
+Lucide React
+
+---
+
+# IMPORTANT
+
+This should NOT look like a student project.
+
+It should look like a venture-funded fintech startup product demo built for Nomura Hackathon judges.
+
+Every page must contain realistic data, beautiful animations, premium fintech UI, smooth transitions, glassmorphism cards, professional charts, AI-powered insights, and mobile-responsive layouts.
+
+Generate all pages, routing, components, sample data, and polished UI screens so screenshots can be directly used in a hackathon presentation.
